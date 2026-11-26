@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 I’m currently learning NLP.<br>
+🌱 I’m currently learning NLP. <br>
 
 
 ## 🌐 Socials:
